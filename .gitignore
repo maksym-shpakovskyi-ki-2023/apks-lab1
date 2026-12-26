@@ -1,0 +1,7 @@
+build/
+out/
+.cache/
+CMakeUserPresets.json
+*.o
+*.obj
+*.exe
